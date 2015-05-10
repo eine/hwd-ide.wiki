@@ -1,0 +1,1 @@
+Just a placeholder. Nothing to add to [@flip111](https://github.com/tgingold/ghdl/issues/111#issuecomment-350451075).
