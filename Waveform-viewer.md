@@ -17,3 +17,8 @@ Of course, wavedrom (or the replacement) can be enhanced with quite a lot of fea
 - Show a given timeframe only. I'd expect this action to be actually computed in the backend so that only the required part is converted to json/svg to be displayed.
 - Change format (binary, decimal, hex). I'd expect this to be computed in the backend too.
 - 'Analog' visualization ([drom/wavedrom#68](https://github.com/drom/wavedrom/issues/68))
+
+---
+
+- [npmjs.com/package/vcd](https://www.npmjs.com/package/vcd) [tessel/vcd](https://github.com/tessel/vcd)
+- [GordonMcGregor/vcd_parser](https://github.com/GordonMcGregor/vcd_parser)
