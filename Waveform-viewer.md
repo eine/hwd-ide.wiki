@@ -22,3 +22,4 @@ Of course, wavedrom (or the replacement) can be enhanced with quite a lot of fea
 
 - [npmjs.com/package/vcd](https://www.npmjs.com/package/vcd) [tessel/vcd](https://github.com/tessel/vcd)
 - [GordonMcGregor/vcd_parser](https://github.com/GordonMcGregor/vcd_parser)
+- [ewa/ad9510spi](https://github.com/ewa/ad9510spi)
