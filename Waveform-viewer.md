@@ -1,4 +1,4 @@
-This is probably the most straightforward part. We want to use gtkwave directly, because it is a great tool. Sadly, it is not valid for web solutions, because AFAIK it does not allow to export neither pngs nor svgs, so it'd be hard to screenshot in the background and automatize cropping/resizing, etc. However, formats are already defined: VCD, GHW... so we can create a replacement for gtkwave which accepts the same format. This can be:
+This is probably the most straightforward part. We want to use gtkwave directly, because it is a great tool. Sadly, it is not valid for web solutions, because AFAIK it does not allow to export neither pngs nor svgs, so it'd be hard to screenshot in the background and automatize cropping, resizing... (see [gtkwave/feature-requests/12](https://sourceforge.net/p/gtkwave/feature-requests/12/)). However, formats are already defined: VCD, GHW... so we can create a replacement for gtkwave which accepts the same format. This can be:
 
 - VCD/GHW to SVG converter.
 - VCD/GHW to JSON converter + [wavedrom](wavedrom.com).
