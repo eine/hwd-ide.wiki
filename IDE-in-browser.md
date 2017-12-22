@@ -27,16 +27,18 @@ Still, I agree with you about possible performance issues. However, I can't see 
 
 For example, a browser-based alternative to atom (i.e. replace nodejs with a golang/C++/python backend) would be:
 
-- [hacdias/filemanager](https://github.com/hacdias/filemanager) is a lightweight web-based file manager written in go. It is a plugin in abiosoft/caddy-docker. See https://henriquedias.com/filemanager/.
-- [CodeMirror](https://codemirror.net/) is *is a versatile text editor implemented in JavaScript for the browser*. It supports multiple languages, including [VHDL](https://codemirror.net/mode/vhdl/index.html).
-- [Vue.js](https://vuejs.org/) yet (another) JavasScript framework, such as AngularJS used by @Nic30.
+- [hacdias/filemanager](https://github.com/hacdias/filemanager) is a lightweight web-based file manager written in go. It allows not only to explore, but also to edit, move, create, remove... both files and foldes.
+  - Uses [Vue.js](https://vuejs.org/) yet (another) JavasScript framework, such as AngularJS used by @Nic30.
+  - Uses [CodeMirror](https://codemirror.net/), *a versatile text editor implemented in JavaScript for the browser*. It supports multiple languages, including [VHDL](https://codemirror.net/mode/vhdl/index.html).
+  - It is a plugin in abiosoft/caddy-docker. See https://henriquedias.com/filemanager/.
+  - Can be deployed as a single 5.5MB (zipped) static binary, or as a 22MB docker image.
 - [Wavedrom](wavedrom.com), or a [D3.js](https://d3js.org)/[Three.js](https://threejs.org) replacement (see below) for waveform visualization.
 - [D3.js](https://d3js.org)/[Three.js](https://threejs.org) for schematic visualization.
 - [jgraph/mxgraph](https://github.com/jgraph/mxgraph) for interactive (meaning browsable, expandable/collapsable and editable) schematic visualization.
 
-The core of the application can be a relatively lightweight (10-20MB) static binary written in go with embedded js and css files. It would rely on external libraries/tools, such as OGDF, GHDL, VCD2SVG, etc. to process heavy tasks. Running it natively or in a docker container is a matter of taste.
+The core of the application is a relatively lightweight static binary written in go with embedded js and css files. It should be extended to rely on external libraries/tools, such as OGDF, GHDL, VCD2SVG, etc. to process heavy tasks. Running it natively or in a docker container is a matter of taste.
 
-A web server written in go with dir watchers is less than 100 lines long. Indeed, Hugo has an embedded web server with livereload capability. Note that it generates a relatively large website in hundreds of milliseconds. Therefore, it is straighforward to use a script to periodically run GHDL/pyVHDLParser, update the data structure and have the website updated. Moreover, JavaScript can be embedded in the templates used by Hugo/Jekyll. This allows to edit files in a codemirror box.
+For example, adding dir watchers is less than 100 lines long. Indeed, Hugo has an embedded web server with livereload capability. Note that it generates a relatively large website in hundreds of milliseconds. Therefore, it is straighforward to use a script to periodically run GHDL/pyVHDLParser, update the data structure and have the website updated.
 
 I have a working example of the livereload scheme described above. I took the concept from [Grunt](https://gruntjs.com/) and [gruntjs/grunt-contrib-watch](https://github.com/gruntjs/grunt-contrib-watch), but I wrote it in golang, in order to drop the dependency on NodeJs. If anyone is interested, I can clean it up and create a docker image for development.
 
