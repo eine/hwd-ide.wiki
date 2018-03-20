@@ -21,3 +21,5 @@ We can learn tricks from digital graphics design (demoscene, animation films, vi
 ---
 
 - https://github.com/nturley/netlistsvg
+- https://github.com/OpenKieler/elkjs
+- https://rtsys.informatik.uni-kiel.de/elklive/
