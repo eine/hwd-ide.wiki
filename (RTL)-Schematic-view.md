@@ -23,3 +23,7 @@ We can learn tricks from digital graphics design (demoscene, animation films, vi
 - https://github.com/nturley/netlistsvg
 - https://github.com/OpenKieler/elkjs
 - https://rtsys.informatik.uni-kiel.de/elklive/
+- https://github.com/dvc94ch/pycircuit
+- https://github.com/dvc94ch/qeda
+  - https://github.com/dvc94ch/pykicad
+  - https://github.com/dvc94ch/chipy
