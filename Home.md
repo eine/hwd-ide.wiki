@@ -1,4 +1,4 @@
-Welcome to the elide wiki!
+Welcome to the hwd-ide wiki!
 
 This wiki started in [tgingold/ghdl#111](https://github.com/tgingold/ghdl/issues/111). It is meant to be a joint effort to bring together existing tools/apps/projects in order to achieve a libre framework/IDE for (V)HDL design.
 
