@@ -7,7 +7,7 @@ Even if the netlist is retrieved, drawing is an issue itself. @Nic30 mentioned a
 > [@flip111](https://github.com/tgingold/ghdl/issues/111#issuecomment-350451075)
 > In both IDE setting and documentation setting i think it would be useful to make visualizations in such a way that they allow you to explore the design.
 
-I quite disagree here. I think it'd be very useful to make PDF versions of the HTML documentation predictable somehow, hence, images/schematics in the documentation should be static. Indeed, kevinpt/symbolator can be a good reference. I think the interactivity in the documentation should be limited to cross-references, and maybe some fancy efects: expandable/collapsable elements (trees, navbars, sidebars), tabs, modals, dialogs...
+I quite disagree here. I think it'd be very useful to make PDF versions of the HTML documentation predictable somehow, hence, images/schematics in the documentation should be static. Indeed, [kevinpt/symbolator](https://github.com/kevinpt/symbolator) can be a good reference. I think the interactivity in the documentation should be limited to cross-references, and maybe some fancy efects: expandable/collapsable elements (trees, navbars, sidebars), tabs, modals, dialogs...
 
 The visualization in the IDE would be the really interactive (and editable) one, requiring JavaScript to support so. This can be similar to Vivado's Block Design, RTLVision, etc.
 
