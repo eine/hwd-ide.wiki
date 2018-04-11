@@ -10,6 +10,8 @@
     - Based on [Eclipse](https://eclipse.org)
         - [ngDesign](https://www.synflow.com/download) supports [Cx](http://cx-lang.org/) | [GitHub](https://github.com/synflow/ngDesign) [EPL & BSD]
         - [Simplifide](https://marketplace.eclipse.org/content/simplifide) [EPL]
+    - [logisim-evolution](https://github.com/reds-heig/logisim-evolution)
+      - [Digital](https://github.com/hneemann/Digital)
 - Closed source:
     - Based on [Eclipse](https://eclipse.org)
         - [Sigasi Premium Doc](http://www.sigasi.com/sigasi-premium-doc) supports VHDL
