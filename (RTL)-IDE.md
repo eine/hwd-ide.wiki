@@ -38,6 +38,10 @@
 
 - [Diagramming software list at Wikipedia](http://en.wikipedia.org/wiki/Diagramming_software)
 
+### Videogames
+
+- [Shenzhen I/O](http://www.zachtronics.com/shenzhen-io/)
+- [TIS-100](http://www.zachtronics.com/tis-100/)
 
 ### Discrete digital part circuit simulators available online:
 
