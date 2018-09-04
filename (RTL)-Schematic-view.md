@@ -27,3 +27,4 @@ We can learn tricks from digital graphics design (demoscene, animation films, vi
 - https://github.com/dvc94ch/qeda
   - https://github.com/dvc94ch/pykicad
   - https://github.com/dvc94ch/chipy
+- https://github.com/tilk/digitaljs
