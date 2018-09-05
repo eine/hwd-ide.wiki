@@ -2,7 +2,7 @@ See [[(RTL) IDE]]
 
 As discussed in [111#issuecomment-230159008](https://github.com/tgingold/ghdl/issues/111#issuecomment-230159008), GHDL itself can be used to generate a tree structure describing the hierarchy of the design, but it is not so straightforward to get the connections (which are required to generate a netlist). I don't know if pyVHDLParser would be better at this task.
 
-Even if the netlist is retrieved, drawing is an issue itself. @Nic30 mentioned an algorithm [above](https://github.com/tgingold/ghdl/issues/111#issuecomment-344714406). @flip111 [mentioned](https://github.com/tgingold/ghdl/issues/111#issuecomment-234287028) a known library: ([OGDF](http://www.ogdf.net)).
+Even if the netlist is retrieved, drawing is an issue itself. @Nic30 mentioned [ELK - Eclipse Layout Kernel](https://www.eclipse.org/elk/)). @flip111 [mentioned](https://github.com/tgingold/ghdl/issues/111#issuecomment-234287028) a known library: ([OGDF](http://www.ogdf.net)).
 
 > [@flip111](https://github.com/tgingold/ghdl/issues/111#issuecomment-350451075)
 > In both IDE setting and documentation setting i think it would be useful to make visualizations in such a way that they allow you to explore the design.
